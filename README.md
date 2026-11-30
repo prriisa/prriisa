@@ -5,7 +5,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=600&height=50&lines=Build.+Break.+Learn.+Repeat.;Code+is+logic+with+a+little+magic+%E2%9C%A8;Small+steps%2C+big+stacks+%F0%9F%9A%80;Ship+it%2C+then+make+it+better.;Stay+curious.+Stay+consistent." alt="Typing animation" />
   </a>
 </p>
----
 
 ### 👩‍💻 About
 
@@ -96,20 +95,9 @@ I turn ideas into clean, functional interfaces on the frontend, then wire them t
   <img src="https://streak-stats.demolab.com?user=prriisa&hide_border=true" alt="streak" />
 </p>
 
-
-
-### 🐍 Contribution Snake
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prriisa/prriisa/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prriisa/prriisa/output/github-contribution-grid-snake.svg" />
-  <img alt="snake contribution graph" src="https://raw.githubusercontent.com/prriisa/prriisa/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prriisa/prriisa/arcade/bomberman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prriisa/prriisa/arcade/bomberman-contribution-graph.svg">
+  <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/prriisa/prriisa/arcade/bomberman-contribution-graph.svg" width="100%">
 </picture>
 
-### 🌍 GitWorld
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/prriisa/prriisa/main/dist/gitworld.svg" width="100%" alt="GitWorld animated city" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,50:203a43,100:2c5364&section=footer" width="100%" alt="" />
