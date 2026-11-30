@@ -2,23 +2,9 @@
 
 <p align="center">
   <a href="https://github.com/prriisa">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=800&height=50&lines=Building+modern+full-stack+web+apps+%E2%9C%A8;MERN+Stack+%C2%B7+React+%C2%B7+Node.js+%C2%B7+MongoDB;LangChain+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+LLM+APIs+%F0%9F%A4%96;B.Tech+CSE+%40+MDU+%C2%B7+Class+of+2029" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=600&height=50&lines=Build.+Break.+Learn.+Repeat.;Code+is+logic+with+a+little+magic+%E2%9C%A8;Small+steps%2C+big+stacks+%F0%9F%9A%80;Ship+it%2C+then+make+it+better.;Stay+curious.+Stay+consistent." alt="Typing animation" />
   </a>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE-MDU_·_2029-2c5364?style=for-the-badge&logo=googlescholar&logoColor=white" />
-  <img src="https://img.shields.io/badge/Frontend-Done-2ea043?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backend-Done-2ea043?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Gen_AI-90%25-1f6feb?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/prriisa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/_prriisa"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="mailto:priyasharma45567@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
 ---
 
 ### 👩‍💻 About
@@ -26,6 +12,14 @@
 I'm a **B.Tech CSE student at Maharshi Dayanand University** (graduating 2029) and an aspiring **MERN Stack Developer** who loves building modern, interactive, and responsive web experiences.
 
 I turn ideas into clean, functional interfaces on the frontend, then wire them to solid backends with **auth, APIs, databases and media handling**. Now I'm adding an AI layer: **LangChain, RAG pipelines, vector databases and LLM APIs**.
+
+<br>
+
+<p align="center">
+  <a href="https://linkedin.com/in/prriisa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/_prriisa"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="mailto:priyasharma45567@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
@@ -103,11 +97,6 @@ I turn ideas into clean, functional interfaces on the frontend, then wire them t
 </p>
 
 
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prriisa&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true" width="100%" alt="activity graph" />
-</p>
 
 ### 🐍 Contribution Snake
 
@@ -116,5 +105,11 @@ I turn ideas into clean, functional interfaces on the frontend, then wire them t
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prriisa/prriisa/output/github-contribution-grid-snake.svg" />
   <img alt="snake contribution graph" src="https://raw.githubusercontent.com/prriisa/prriisa/output/github-contribution-grid-snake.svg" />
 </picture>
+
+### 🌍 GitWorld
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/prriisa/prriisa/main/dist/gitworld.svg" width="100%" alt="GitWorld animated city" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,50:203a43,100:2c5364&section=footer" width="100%" alt="" />
