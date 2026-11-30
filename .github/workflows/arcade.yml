@@ -1,9 +1,13 @@
+
 name: generate arcade contribution graphs
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # daily
-  workflow_dispatch:       # manual run button
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
 jobs:
   generate:
@@ -17,7 +21,7 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: "bomberman"        # e.g. "bomberman,galaga" for several
+          games: "bomberman"
 
       - name: push SVGs to the arcade branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
